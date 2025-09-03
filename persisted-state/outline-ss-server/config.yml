@@ -1,5 +1,0 @@
-keys:
-  - cipher: chacha20-ietf-poly1305
-    id: '0'
-    port: 47201
-    secret: v7t0PpRsxgBW6J5RZK4iDs
